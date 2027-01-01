@@ -31,9 +31,6 @@ list<string> josephus(list<string>& nombres, int n) que retorna una lista con lo
 nombres de los soldados en el orden que han de ser eliminados y en ultimo lugar
 el nombre del soldado que escapa.
 */
-/*
-El código 
-*/
 
 
 list<string> josephus(list<string> &nombres, int n)
