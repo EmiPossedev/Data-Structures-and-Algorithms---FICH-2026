@@ -5,7 +5,7 @@ using namespace std;
 template<typename T>
 void showStructure(const T &structure)
 {
-    for(const auto &data : structure)
+    for (const auto &data : structure)
     {
         cout << data << " ";
     }
